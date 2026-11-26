@@ -1,7 +1,7 @@
 
 # Olá! Eu sou Gregório De Lucca 👋
 
-💻 **Desenvolvedor Full Stack | Foco em Front-end**
+💻 **Tecnologo  Analista Desenvolvimento de Sistema | foco em desenvolvimento fullstack em analise de dados 
 
 Sou desenvolvedor com experiência na criação e manutenção de aplicações web e sistemas ERP, utilizando tecnologias modernas do ecossistema JavaScript e TypeScript.
 
