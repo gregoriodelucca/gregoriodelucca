@@ -1,21 +1,29 @@
 
 # Olá! Eu sou Gregório De Lucca 👋
 
-💻 **Tecnologo  Analista Desenvolvimento de Sistema | foco em desenvolvimento fullstack em analise de dados 
+💻 **Desenvolvedor de Software Júnior | Analista de Desenvolvimento de Sistemas**
 
-Sou desenvolvedor com experiência na criação e manutenção de aplicações web e sistemas ERP, utilizando tecnologias modernas do ecossistema JavaScript e TypeScript.
+Atualmente trabalho na **Loma Bem Protegido**, em **Jundiaí – SP**, atuando como Desenvolvedor de Software Júnior.
 
-Tenho experiência com desenvolvimento de interfaces utilizando React.js, Next.js e Angular, além do desenvolvimento de APIs e aplicações back-end com Node.js e NestJS.
+Estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNIFATECIE**, buscando aprimorar meus conhecimentos e evoluir profissionalmente na área de tecnologia.
 
-Atualmente, estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNIFATECIE**, buscando aprimorar meus conhecimentos em arquitetura de software, desenvolvimento web e soluções escaláveis.
+Tenho conhecimentos em desenvolvimento de aplicações web, APIs e sistemas, utilizando tecnologias como Java 25, Spring, Python, Next.js, NestJS, Node.js, AWS e PostgreSQL.
 
 ## 🎓 Formação acadêmica
 
 - Tecnólogo em Análise e Desenvolvimento de Sistemas — UNIFATECIE (Em andamento).
 
+## 💼 Experiência profissional
+
+- **Loma Bem Protegido — Desenvolvedor de Software Júnior**
+- Localização: Jundiaí – SP.
+
 ## 👨‍💻 Tecnologias e ferramentas
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java_25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 25" />
+  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
@@ -34,10 +42,12 @@ Atualmente, estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistema
 
 ## 🚀 Conhecimentos e atuação
 
+- Desenvolvimento de aplicações com Java 25 e Spring.
+- Desenvolvimento de aplicações utilizando Python.
 - Desenvolvimento de interfaces web com React.js e Next.js.
-- Desenvolvimento de aplicações com TypeScript e JavaScript.
 - Desenvolvimento back-end com Node.js e NestJS.
-- Desenvolvimento de aplicações com Angular.
+- Desenvolvimento de aplicações com TypeScript e JavaScript.
+- Conhecimentos em Angular.
 - Criação e integração de APIs REST.
 - Estilização de interfaces com Tailwind CSS.
 - Banco de dados relacionais com PostgreSQL.
@@ -59,4 +69,3 @@ Atualmente, estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistema
 ---
 
 ⭐ Obrigado por visitar meu perfil!
-
