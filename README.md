@@ -1,59 +1,67 @@
 
 # Olá! Eu sou Gregório De Lucca 👋
 
-💻 **Desenvolvedor de Software Júnior | Analista de Desenvolvimento de Sistemas**
+💻 **Analista de Suporte e Desenvolvimento de Sistemas | Desenvolvedor de Software**
 
-Atualmente trabalho na **Loma Bem Protegido**, em **Jundiaí – SP**, atuando como Desenvolvedor de Software Júnior.
+Atualmente trabalho na **Loma Bem Protegido**, empresa localizada em **Jundiaí – SP**, atuando como Analista de Suporte e Desenvolvimento de Sistemas.
 
-Estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNIFATECIE**, buscando aprimorar meus conhecimentos e evoluir profissionalmente na área de tecnologia.
+No meu dia a dia, trabalho com suporte, manutenção e desenvolvimento de sistemas, participando da criação de soluções para otimizar processos e atender às necessidades da empresa.
 
-Tenho conhecimentos em desenvolvimento de aplicações web, APIs e sistemas, utilizando tecnologias como Java 25, Spring, Python, Next.js, NestJS, Node.js, AWS e PostgreSQL.
+Atualmente, desenvolvo principalmente:
+
+- **CRM:** desenvolvimento e evolução de um sistema de gestão de relacionamento com clientes.
+- **Sistema de Vistoria de Veículos:** desenvolvimento de uma plataforma para gerenciamento de vistorias veiculares.
+
+Nos projetos, utilizo principalmente **Java, Next.js, PostgreSQL e AWS**.
+
+Também estou cursando **Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNIFATECIE**, buscando evoluir constantemente meus conhecimentos e habilidades na área de tecnologia.
 
 ## 🎓 Formação acadêmica
 
-- Tecnólogo em Análise e Desenvolvimento de Sistemas — UNIFATECIE (Em andamento).
+- **UNIFATECIE** — Tecnólogo em Análise e Desenvolvimento de Sistemas (10/2026 – Em andamento).
 
 ## 💼 Experiência profissional
 
-- **Loma Bem Protegido — Desenvolvedor de Software Júnior**
-- Localização: Jundiaí – SP.
+**Loma Bem Protegido — Analista de Suporte e Desenvolvimento de Sistemas**
 
-## 👨‍💻 Tecnologias e ferramentas
+📍 Jundiaí – SP
+
+📅 **11/2026 – Atualmente**
+
+- Suporte e manutenção de sistemas.
+- Desenvolvimento e evolução de aplicações.
+- Desenvolvimento de CRM.
+- Desenvolvimento de sistema de vistoria de veículos.
+- Atuação com Java, Next.js, PostgreSQL e AWS.
+
+## 🚀 Tecnologias e ferramentas
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java_25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 25" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" alt="Spring" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" alt="NestJS" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
-## 🚀 Conhecimentos e atuação
+## 👨‍💻 Áreas de atuação
 
-- Desenvolvimento de aplicações com Java 25 e Spring.
-- Desenvolvimento de aplicações utilizando Python.
-- Desenvolvimento de interfaces web com React.js e Next.js.
-- Desenvolvimento back-end com Node.js e NestJS.
-- Desenvolvimento de aplicações com TypeScript e JavaScript.
-- Conhecimentos em Angular.
-- Criação e integração de APIs REST.
-- Estilização de interfaces com Tailwind CSS.
-- Banco de dados relacionais com PostgreSQL.
-- Conhecimentos em AWS e computação em nuvem.
-- Versionamento de código com Git e GitHub.
-- Desenvolvimento e manutenção de sistemas ERP.
+- Desenvolvimento back-end com Java e Spring Boot.
+- Desenvolvimento front-end com Angular e Next.js.
+- Desenvolvimento de aplicações com Node.js e Python.
+- Desenvolvimento e integração de sistemas.
+- Criação e manutenção de sistemas CRM.
+- Desenvolvimento de sistemas de vistoria veicular.
+- Banco de dados PostgreSQL.
+- Computação em nuvem com AWS e Azure.
+- Containerização com Docker.
+- Orquestração de containers com Kubernetes.
+- Suporte e manutenção de sistemas.
 
 ## 🌐 Contato
 
