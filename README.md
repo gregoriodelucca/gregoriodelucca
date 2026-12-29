@@ -4,14 +4,15 @@
 
 ## 🙋‍♂️ Quem eu sou
 
-Olá! Sou **Desenvolvedor Front-end, UX/UI Designer e QA**. Crio interfaces, desenvolvo novas soluções e cuido da qualidade do que chega ao usuário.
+Olá! Sou **Desenvolvedor Web**, com foco em **Front-end, UX/UI Design e QA**, e tenho conhecimentos em **web design e animação visual digital**. Crio interfaces, desenvolvo novas soluções e cuido da qualidade do que chega ao usuário.
 
 Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban, painéis e telas de atendimento**, atuando em criação, desenvolvimento e inovação. Hoje faço parte da área de **Desenvolvimento e Inovação** da **Loma Bem Protegido**, em **Jundiaí – SP**, trabalhando em um CRM para vistoria de veículos.
 
 **No meu dia a dia:**
 
-- 💻 **Front-end:** desenvolvo com **Next.js, React.js, TypeScript e Tailwind CSS**.
+- 💻 **Front-end:** desenvolvo com **Next.js, React.js, TypeScript, Tailwind CSS e Node.js**.
 - 🎨 **UX/UI Design:** desenho telas simples, responsivas e fáceis de usar.
+- ✨ **Web design e animação digital:** crio animações visuais para as telas, com **After Effects e React.js**.
 - 🧪 **QA:** faço testes funcionais e homologação antes da entrega.
 - 📋 **Regras de negócio:** tenho conhecimento para entender a necessidade da área e transformá-la em solução.
 - 🔍 **Revisão de código:** faço **code review** com apoio de **Claude AI**.
@@ -52,7 +53,7 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 
 ## 👨‍💻 Áreas de atuação
 
-- **Front-end:** interfaces responsivas com TypeScript, Next.js, React.js, Tailwind CSS e Angular.
+- **Front-end:** interfaces responsivas com TypeScript, Next.js, React.js, Tailwind CSS, Angular e Node.js.
 - **UX/UI Design:** foco em usabilidade e experiência do usuário.
 - **QA:** testes funcionais, homologação e revisão de código.
 - **Integração com APIs:** filtros, buscas e paginação nas telas.
