@@ -46,7 +46,7 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 - Desenvolvimento front-end e **UX/UI Design** com **TypeScript, Next.js e Tailwind CSS**.
 - Revisão de código (**code review**) com apoio de **Claude AI** para análise e produtividade.
 - Garantia de qualidade (**QA**), testes funcionais e homologação de regras de negócio.
-- Consultas e manipulação de dados em **PostgreSQL**, containerização com **Docker** e ambientes na **AWS**.
+- Consultas e manipulação de dados em **PostgreSQL**.
 
 ## 👨‍💻 Áreas de atuação
 
@@ -54,7 +54,6 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 - **UX/UI Design:** foco em usabilidade e experiência do usuário.
 - **QA:** testes funcionais, homologação e revisão de código.
 - **Integrações e dados:** Node.js, SQL e PostgreSQL.
-- **Cloud e DevOps:** AWS, AWS Lambda, Linux, Docker e CI/CD com GitHub e GitLab.
 - **IA Generativa:** Claude AI e Ollama no fluxo de desenvolvimento.
 
 ## 🎓 Formação acadêmica
@@ -63,7 +62,7 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 
 📅 **10/2026 – Em andamento**
 
-- Práticas em **JavaScript, TypeScript e SQL**, **DevOps** (AWS, Linux, Docker, CI/CD e Git) e **IA Generativa** (Ollama).
+- Práticas em **JavaScript, TypeScript e SQL**, **Cloud e DevOps** (AWS, AWS Lambda, Linux, Docker, CI/CD, Git, GitHub e GitLab) e **IA Generativa** (Ollama).
 
 ## 🌐 Contato
 
