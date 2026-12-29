@@ -43,6 +43,7 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 
 - Criação de novas soluções, evolução e manutenção de um **sistema CRM para vistoria de veículos**.
 - Desenvolvimento front-end e **UX/UI Design** com **TypeScript, Next.js e Tailwind CSS**.
+- Criação de **animações de carregamento** com a identidade visual da empresa, usando **After Effects, React.js e Claude AI**, para deixar a espera mais clara para o usuário.
 - Revisão de código (**code review**) com apoio de **Claude AI** para análise e produtividade.
 - Garantia de qualidade (**QA**), testes funcionais e homologação de regras de negócio.
 - Integração das telas com as **APIs** do sistema, com filtros, buscas e paginação.
