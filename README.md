@@ -28,7 +28,6 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
   <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/UX%2FUI_Design-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="UX/UI Design" />
   <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge" alt="AWS" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
@@ -46,14 +45,14 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 - Desenvolvimento front-end e **UX/UI Design** com **TypeScript, Next.js e Tailwind CSS**.
 - Revisão de código (**code review**) com apoio de **Claude AI** para análise e produtividade.
 - Garantia de qualidade (**QA**), testes funcionais e homologação de regras de negócio.
-- Consultas e manipulação de dados em **PostgreSQL**.
+- Integração das telas com as **APIs** do sistema, com filtros, buscas e paginação.
 
 ## 👨‍💻 Áreas de atuação
 
 - **Front-end:** interfaces responsivas com TypeScript, Next.js, React.js, Tailwind CSS e Angular.
 - **UX/UI Design:** foco em usabilidade e experiência do usuário.
 - **QA:** testes funcionais, homologação e revisão de código.
-- **Integrações e dados:** Node.js, SQL e PostgreSQL.
+- **Integração com APIs:** filtros, buscas e paginação nas telas.
 - **IA Generativa:** Claude AI e Ollama no fluxo de desenvolvimento.
 
 ## 🎓 Formação acadêmica
