@@ -15,8 +15,9 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 **No meu dia a dia:**
 
 - 💻 **Front-end:** desenvolvo com **Next.js, React.js, TypeScript, Tailwind CSS e Node.js**.
+- ⚙️ **Back-end:** dou assistência no desenvolvimento e faço consultas em **SQL (PostgreSQL)**.
+- ☁️ **Cloud e Linux:** acompanho a infraestrutura na **AWS**, com **Linux** e **Docker**.
 - 🎨 **UX/UI Design:** desenho telas simples, responsivas e fáceis de usar.
-- ✨ **Web design e animação digital:** crio animações visuais para as telas, com **After Effects e React.js**.
 - 🧪 **QA:** faço testes funcionais e homologação antes da entrega.
 - 📋 **Regras de negócio:** tenho conhecimento para entender a necessidade da área e transformá-la em solução.
 - 🔍 **Revisão de código:** faço **code review** com apoio de **Claude AI**.
@@ -52,7 +53,8 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 
 - Criação de novas soluções, evolução e manutenção de um **sistema CRM para vistoria de veículos**.
 - Desenvolvimento front-end e **UX/UI Design** com **TypeScript, Next.js e Tailwind CSS**.
-- Criação de **animações de carregamento** com a identidade visual da empresa, usando **After Effects, React.js e Claude AI**, para deixar a espera mais clara para o usuário.
+- Assistência no desenvolvimento **back-end** e consultas em banco de dados **SQL (PostgreSQL)**.
+- Acompanhamento de infraestrutura em **cloud (AWS)**, com **Linux** e **Docker**.
 - Revisão de código (**code review**) com apoio de **Claude AI** para análise e produtividade.
 - Garantia de qualidade (**QA**), testes funcionais e homologação de regras de negócio.
 - Integração das telas com as **APIs** do sistema, com filtros, buscas e paginação.
@@ -60,6 +62,8 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 ## 👨‍💻 Áreas de atuação
 
 - **Front-end:** interfaces responsivas com TypeScript, Next.js, React.js, Tailwind CSS, Angular e Node.js.
+- **Back-end:** assistência no desenvolvimento e consultas em SQL (PostgreSQL).
+- **Cloud e Linux:** AWS, Linux e Docker.
 - **UX/UI Design:** foco em usabilidade e experiência do usuário.
 - **QA:** testes funcionais, homologação e revisão de código.
 - **Integração com APIs:** filtros, buscas e paginação nas telas.
