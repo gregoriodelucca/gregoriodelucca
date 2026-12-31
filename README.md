@@ -1,12 +1,16 @@
 # Olá! Eu sou Gregório De Lucca 👋
 
-💻 **Desenvolvedor Front-end | UX/UI Designer | QA**
+💻 **Analista de Desenvolvimento de Sistemas Júnior | Front-end | UX/UI Designer | QA**
 
 ## 🙋‍♂️ Quem eu sou
 
-Olá! Sou **Desenvolvedor Web**, com foco em **Front-end, UX/UI Design e QA**, e tenho conhecimentos em **web design e animação visual digital**. Crio interfaces, desenvolvo novas soluções e cuido da qualidade do que chega ao usuário.
+Sou **Analista de Desenvolvimento de Sistemas Júnior**, com experiência em desenvolvimento, inovação e criação de aplicações web utilizando **TypeScript, Next.js, React.js e Tailwind CSS**, aliando boas práticas de código, arquitetura, testes e UX/UI Design.
 
-Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban, painéis e telas de atendimento**, atuando em criação, desenvolvimento e inovação. Hoje faço parte da área de **Desenvolvimento e Inovação** da **Loma Bem Protegido**, em **Jundiaí – SP**, trabalhando em um CRM para vistoria de veículos.
+Atualmente, atuo na área de **Desenvolvimento e Inovação** como **Desenvolvedor Front-end e QA** na **Loma Bem Protegido**, contribuindo na criação de novas soluções, design de interfaces (UX/UI), desenvolvimento front-end, revisão de código (code review) e melhorias contínuas em um sistema CRM para vistoria de veículos. No dia a dia, trabalho diretamente com TypeScript, Next.js e Tailwind CSS, além de atuar na garantia de qualidade (QA), consultas em bancos de dados SQL (PostgreSQL), acompanhamento de infraestrutura na AWS, Docker e uso de Inteligência Artificial (Claude AI) para acelerar entregas e apoiar na análise de código.
+
+Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Sistemas (ADS)** pela **UniFatecie**, aprofundando conhecimentos em Inteligência Artificial e DevOps, com foco em JavaScript, TypeScript e SQL. Na prática, aplico conceitos de IA Generativa e modelos locais com Ollama, além de rotinas de DevOps envolvendo AWS (Lambda), ambientes Linux, containerização com Docker, esteiras de CI/CD (pipelines) e versionamento com Git, GitHub e GitLab.
+
+**Principais tecnologias:** Java, Spring Boot, TypeScript, Next.js, Python, Angular, React.js, Tailwind CSS, UX/UI Design, Node.js, JavaScript, PostgreSQL, QA, AWS (Lambda), Docker, Linux, CI/CD, Git, GitHub, GitLab e IA Generativa (Ollama e Claude AI).
 
 **No meu dia a dia:**
 
@@ -17,11 +21,12 @@ Tenho experiência com **sistemas CRM visuais**, com **funil de vendas em Kanban
 - 📋 **Regras de negócio:** tenho conhecimento para entender a necessidade da área e transformá-la em solução.
 - 🔍 **Revisão de código:** faço **code review** com apoio de **Claude AI**.
 
-🎓 Também curso **Análise e Desenvolvimento de Sistemas** na **UNIFATECIE**.
-
 ## 🚀 Tecnologias e ferramentas
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=white" alt="React.js" />
