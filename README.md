@@ -61,6 +61,10 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 
 ## 👨‍💻 Áreas de atuação
 
+**Áreas:** Desenvolvimento de Sistemas e Segurança da Informação.
+
+**Interesses:** Análise de Dados.
+
 - **Front-end:** interfaces responsivas com TypeScript, Next.js, React.js, Tailwind CSS, Angular e Node.js.
 - **Back-end:** assistência no desenvolvimento e consultas em SQL (PostgreSQL).
 - **Cloud e Linux:** AWS, Linux e Docker.
