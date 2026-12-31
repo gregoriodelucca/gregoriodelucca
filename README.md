@@ -6,7 +6,7 @@
 
 Sou **Analista de Desenvolvimento de Sistemas Júnior**, com experiência em desenvolvimento, inovação e criação de aplicações web utilizando **TypeScript, Next.js, React.js e Tailwind CSS**, aliando boas práticas de código, arquitetura, testes e UX/UI Design.
 
-Atualmente, atuo na área de **Desenvolvimento e Inovação** como **Desenvolvedor Front-end e QA** na **Loma Bem Protegido**, contribuindo na criação de novas soluções, design de interfaces (UX/UI), desenvolvimento front-end, revisão de código (code review) e melhorias contínuas em um sistema CRM para vistoria de veículos. No dia a dia, trabalho diretamente com TypeScript, Next.js e Tailwind CSS, além de atuar na garantia de qualidade (QA), consultas em bancos de dados SQL (PostgreSQL), acompanhamento de infraestrutura na AWS, Docker e uso de Inteligência Artificial (Claude AI) para acelerar entregas e apoiar na análise de código.
+Atualmente, atuo na área de **Desenvolvimento e Inovação** como **Analista de Desenvolvimento de Sistemas Júnior** na **Loma Bem Protegido**, em um **sistema CRM para vistoria de veículos**. Dou assistência no desenvolvimento **front-end e back-end**, com o front-end em **Next.js**, faço **QA** e analiso o código (code review), além de contribuir na criação de novas soluções, no design de interfaces (UX/UI) e em melhorias contínuas. No dia a dia, trabalho diretamente com TypeScript, Next.js e Tailwind CSS, além de atuar na garantia de qualidade (QA), consultas em bancos de dados SQL (PostgreSQL), acompanhamento de infraestrutura na AWS, Docker e uso de Inteligência Artificial (Claude AI) para acelerar entregas e apoiar na análise de código.
 
 Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Sistemas (ADS)** pela **UniFatecie**, aprofundando conhecimentos em Inteligência Artificial e DevOps, com foco em JavaScript, TypeScript e SQL. Na prática, aplico conceitos de IA Generativa e modelos locais com Ollama, além de rotinas de DevOps envolvendo AWS (Lambda), ambientes Linux, containerização com Docker, esteiras de CI/CD (pipelines) e versionamento com Git, GitHub e GitLab.
 
@@ -46,7 +46,7 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 
 ## 💼 Experiência profissional
 
-**Loma Bem Protegido — Desenvolvedor Front-end & QA (Desenvolvimento e Inovação)**
+**Loma Bem Protegido — Analista de Desenvolvimento de Sistemas Júnior (Desenvolvimento e Inovação)**
 
 📍 Jundiaí – SP | 📅 **11/2026 – Atualmente**
 
