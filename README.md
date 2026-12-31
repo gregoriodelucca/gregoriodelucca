@@ -79,7 +79,10 @@ Também estou cursando o Tecnólogo EAD em **Análise e Desenvolvimento de Siste
 
 📅 **10/2026 – Em andamento**
 
-- Práticas em **JavaScript, TypeScript e SQL**, **Cloud e DevOps** (AWS, AWS Lambda, Linux, Docker, CI/CD, Git, GitHub e GitLab) e **IA Generativa** (Ollama).
+- **Linguagens:** C, JavaScript, TypeScript, Java, Python e SQL.
+- **DevOps, Cloud e Infraestrutura:** AWS, AWS Lambda, Linux, Docker, CI/CD, Git, GitHub e GitLab.
+- **Segurança da Informação.**
+- **IA Generativa:** Ollama.
 
 ## 🌐 Contato
 
